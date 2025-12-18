@@ -144,7 +144,14 @@ for ($i = 1; $i <= 100; $i++) {
 
 <h1> Exo 12</h1>
 <?php
+
     $fighters=['Zelda','Samus','Bowser','Peach','Lucina'] ;
+    
+    foreach($fighters as $nomfighters){
+        if  (strlen($nomfighters)  == 6) {
+            echo $nomfighters."<br>";
+        }
+    }
 ?>
 
 
