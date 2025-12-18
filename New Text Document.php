@@ -154,6 +154,22 @@ for ($i = 1; $i <= 100; $i++) {
     }
 ?>
 
+<h1> Exo 13</h1>
+<?php
+$smallestnbnrcontest=[93,5,3,4,20,2,7,8,9,100] ;
+$plusgrandevaleur = 100000000;
+
+foreach($smallestnbnrcontest as $newChallengernbr){
+    if  ($newChallengernbr < $plusgrandevaleur) { 
+        $plusgrandevaleur = $newChallengernbr;
+    }
+}
+echo $plusgrandevaleur;
+
+
+?>
+
+
 
 </body>
 </html>
